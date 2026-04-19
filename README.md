@@ -4,12 +4,6 @@
 
 ---
 
-## 📸 Preview
-
-![Stopwatch Pro UI](https://raw.githubusercontent.com/Ansh181005/StopWatch_Web_App/main/preview.png)
-
----
-
 ## 🚀 Features
 
 | Feature | Description |
